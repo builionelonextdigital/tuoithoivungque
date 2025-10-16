@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trò Chơi Tuổi Thơ Vùng Quê - Ký Ức Đẹp Đẽ</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>🏡 Tuổi Thơ Vùng Quê</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Trang Chủ</a></li>
+                    <li><a href="#games">Trò Chơi</a></li>
+                    <li><a href="#stories">Câu Chuyện</a></li>
+                    <li><a href="#rural-photos">Vùng Quê</a></li>
+                    <li><a href="#quiz">Đố Vui</a></li>
+                    <li><a href="#interactive-section">Chơi Ngay</a></li>
+                    <li><a href="#memories">Ký Ức</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-image" style="background-image: url('https://media.doanhnghiepvn.vn/Images/Uploaded/Share/2020/04/26/Ngam-hon-que-cu-khien-ai-cung-muon-quay-ve_16.jpg');"></div>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">Những Trò Chơi Tuổi Thơ</h1>
+            <p class="hero-subtitle">Khám phá lại những ký ức đẹp đẽ của tuổi thơ vùng quê Việt Nam</p>
+            <button class="cta-button" onclick="scrollToSection('interactive-section')">Khám Phá Ngay</button>
+        </div>
+        <div class="hero-animation">
+            <div class="floating-element">🏃‍♂️</div>
+            <div class="floating-element">🎪</div>
+            <div class="floating-element">🪁</div>
+            <div class="floating-element">⚽</div>
+        </div>
+    </section>
+
+    <!-- Games Section -->
+    <section id="games" class="games-section">
+        <div class="container">
+            <h2 class="section-title">Trò Chơi Dân Gian</h2>
+            <div class="games-grid">
+                <div class="game-card" data-game="keo-co">
+                    <div class="game-content">
+                        <div class="game-icon">🤝</div>
+                        <h3>Kéo Co</h3>
+                        <p>Trò chơi đoàn kết, rèn luyện sức mạnh tập thể</p>
+                        <button class="play-button" onclick="playGame('keo-co')">Chơi Ngay</button>
+                    </div>
+                </div>
+
+                <div class="game-card" data-game="o-an-quan">
+                    <div class="game-content">
+                        <div class="game-icon">🎯</div>
+                        <h3>Ô Ăn Quan</h3>
+                        <p>Trò chơi trí tuệ với những viên sỏi và hố đất</p>
+                        <button class="play-button" onclick="playGame('o-an-quan')">Chơi Ngay</button>
+                    </div>
+                </div>
+
+                <div class="game-card" data-game="banh-dung">
+                    <div class="game-content">
+                        <div class="game-icon">🏓</div>
+                        <h3>Bắn Đung</h3>
+                        <p>Trò chơi khéo léo với những viên đất sét</p>
+                        <button class="play-button" onclick="playGame('banh-dung')">Chơi Ngay</button>
+                    </div>
+                </div>
+
+                <div class="game-card" data-game="tho-chim">
+                    <div class="game-content">
+                        <div class="game-icon">🕊️</div>
+                        <h3>Thả Chim</h3>
+                        <p>Trò chơi vận động với những chú chim giấy</p>
+                        <button class="play-button" onclick="playGame('tho-chim')">Chơi Ngay</button>
+                    </div>
+                </div>
+
+                <div class="game-card" data-game="nhay-day">
+                    <div class="game-content">
+                        <div class="game-icon">🦘</div>
+                        <h3>Nhảy Dây</h3>
+                        <p>Trò chơi rèn luyện sự khéo léo và nhịp điệu</p>
+                        <button class="play-button" onclick="playGame('nhay-day')">Chơi Ngay</button>
+                    </div>
+                </div>
+
+                <div class="game-card" data-game="banh-da">
+                    <div class="game-content">
+                        <div class="game-icon">⚽</div>
+                        <h3>Bắn Da</h3>
+                        <p>Trò chơi phổ biến với những viên bi đầy màu sắc</p>
+                        <button class="play-button" onclick="playGame('banh-da')">Chơi Ngay</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stories Section -->
+    <section id="stories" class="stories-section">
+        <div class="container">
+            <h2 class="section-title">Câu Chuyện Tuổi Thơ</h2>
+            <div class="story-carousel">
+                <div class="story-card active">
+                    <div class="story-image">🌾</div>
+                    <h3>Những Chiều Hè</h3>
+                    <p>Chiều hè oi ả, chúng tôi thường tụ tập ở sân đình làng để chơi những trò chơi dân gian. Tiếng cười vang vọng khắp xóm làng, tạo nên những ký ức không thể quên.</p>
+                </div>
+                <div class="story-card">
+                    <div class="story-image">🏮</div>
+                    <h3>Đêm Trăng</h3>
+                    <p>Dưới ánh trăng vàng, những trò chơi như bịt mắt bắt dê, rồng rắn lên mây trở nên thú vị hơn bao giờ hết. Những kỷ niệm đó mãi mãi in sâu trong tâm trí.</p>
+                </div>
+                <div class="story-card">
+                    <div class="story-image">🎋</div>
+                    <h3>Làng Quê Yên Bình</h3>
+                    <p>Những con đường đất, những cây đa cổ thụ, và tiếng chuông chùa vang vọng tạo nên khung cảnh bình yên cho những trò chơi tuổi thơ.</p>
+                </div>
+                <div class="story-card">
+                    <div class="story-image">🌊</div>
+                    <h3>Bến Sông Quê</h3>
+                    <p>Những buổi chiều tắm sông, bắt cá bằng tay, hay ngồi trên bến đá ngắm hoàng hôn. Dòng sông quê hương chứng kiến bao nhiêu kỷ niệm đẹp của tuổi thơ chúng tôi.</p>
+                </div>
+                <div class="story-card">
+                    <div class="story-image">🍃</div>
+                    <h3>Mùa Thu Lá Vàng</h3>
+                    <p>Mùa thu đến, lá vàng rơi đầy sân. Chúng tôi thích nhặt những chiếc lá đẹp nhất để ép khô, hoặc chơi trò tung lá lên trời và đếm xem ai bắt được nhiều nhất.</p>
+                </div>
+                <div class="story-card">
+                    <div class="story-image">🌧️</div>
+                    <h3>Những Cơn Mưa Rào</h3>
+                    <p>Mùa mưa, chúng tôi chạy ra ngoài tắm mưa, chơi trong những vũng nước, hoặc ngồi trong nhà nghe tiếng mưa rơi trên mái tranh và kể chuyện ma.</p>
+                </div>
+                <div class="story-card">
+                    <div class="story-image">🔥</div>
+                    <h3>Đêm Lửa Trại</h3>
+                    <p>Những đêm trăng tròn, cả xóm tụ tập quanh đống lửa trại, kể chuyện cổ tích, hát những bài ca dân gian, và chơi các trò chơi truyền thống dưới ánh lửa ấm áp.</p>
+                </div>
+                <div class="story-card">
+                    <div class="story-image">🌻</div>
+                    <h3>Cánh Đồng Hoa</h3>
+                    <p>Mùa hoa nở, chúng tôi chạy trên những cánh đồng đầy hoa cúc, hoa dã quỳ. Những bó hoa đẹp nhất được mang về cắm trong nhà, tạo nên không gian ấm cúng.</p>
+                </div>
+                <div class="story-card">
+                    <div class="story-image">🍯</div>
+                    <h3>Đi Lấy Mật Ong</h3>
+                    <p>Mùa hoa nhãn, chúng tôi theo ông nội đi lấy mật ong. Cảm giác ngọt ngào của mật ong nguyên chất, mùi thơm của sáp ong là những kỷ niệm khó quên.</p>
+                </div>
+                <div class="story-card">
+                    <div class="story-image">🎭</div>
+                    <h3>Đêm Hát Chèo</h3>
+                    <p>Những đêm có đoàn chèo về làng, chúng tôi được xem những vở kịch dân gian hay. Tiếng hát chèo mượt mà, những điệu múa uyển chuyển in sâu trong ký ức.</p>
+                </div>
+            </div>
+            <div class="story-nav">
+                <button class="nav-btn prev" onclick="changeStory(-1)">‹</button>
+                <button class="nav-btn next" onclick="changeStory(1)">›</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rural Photos Section -->
+    <section id="rural-photos" class="rural-photos-section">
+        <div class="container">
+            <h2 class="section-title">Vùng Quê Đẹp Đẽ</h2>
+            <p class="section-subtitle">Khám phá vẻ đẹp bình yên của những miền quê Việt Nam</p>
+            
+            <div class="photo-categories">
+                <button class="category-btn active" onclick="filterPhotos('all')">Tất Cả</button>
+                <button class="category-btn" onclick="filterPhotos('landscape')">Phong Cảnh</button>
+                <button class="category-btn" onclick="filterPhotos('village')">Làng Quê</button>
+                <button class="category-btn" onclick="filterPhotos('activities')">Hoạt Động</button>
+            </div>
+
+            <div class="photo-gallery">
+                <div class="photo-item" data-category="activities">
+                    <div class="photo-real" style="background-image: url('https://media.doanhnghiepvn.vn/Images/Uploaded/Share/2020/04/26/Ngam-hon-que-cu-khien-ai-cung-muon-quay-ve_2.jpg');">
+                        <div class="photo-overlay">
+                            <h4>Trò Chơi Dân Gian</h4>
+                            <p>Thời chưa có Internet và những trò chơi hiện đại, trẻ em làng quê chơi những trò chơi đơn giản, có khi là tự sáng tạo ra</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="photo-item" data-category="activities">
+                    <div class="photo-real" style="background-image: url('https://media.doanhnghiepvn.vn/Images/Uploaded/Share/2020/04/26/Ngam-hon-que-cu-khien-ai-cung-muon-quay-ve_3.jpg');">
+                        <div class="photo-overlay">
+                            <h4>Trốn Tìm & Rồng Rắn</h4>
+                            <p>Trốn tìm "5-10-15-20", bịt mắt bắt dê, rồng rắn lên mây... trở thành những trò chơi "kinh điển" của trẻ em thời bấy giờ</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="photo-item" data-category="activities">
+                    <div class="photo-real" style="background-image: url('https://media.doanhnghiepvn.vn/Images/Uploaded/Share/2020/04/26/Ngam-hon-que-cu-khien-ai-cung-muon-quay-ve_4.jpg');">
+                        <div class="photo-overlay">
+                            <h4>Chơi Đùa Với Rơm</h4>
+                            <p>Ngay cả đống rơm cũng trở thành trò chơi "vui bất tận" của lũ trẻ</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="photo-item" data-category="activities">
+                    <div class="photo-real" style="background-image: url('https://media.doanhnghiepvn.vn/Images/Uploaded/Share/2020/04/26/Ngam-hon-que-cu-khien-ai-cung-muon-quay-ve_5.jpg');">
+                        <div class="photo-overlay">
+                            <h4>Nhảy Dây Quê</h4>
+                            <p>Những trò chơi vận động đơn giản nhưng đầy niềm vui của trẻ em làng quê</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="photo-item" data-category="landscape">
+                    <div class="photo-real" style="background-image: url('https://media.doanhnghiepvn.vn/Images/Uploaded/Share/2020/04/26/Ngam-hon-que-cu-khien-ai-cung-muon-quay-ve_6.jpg');">
+                        <div class="photo-overlay">
+                            <h4>Cánh Đồng Quê</h4>
+                            <p>Những cánh đồng xanh bát ngát, nơi trẻ em thỏa sức chạy nhảy và vui chơi</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="photo-item" data-category="activities">
+                    <div class="photo-real" style="background-image: url('https://media.doanhnghiepvn.vn/Images/Uploaded/Share/2020/04/26/Ngam-hon-que-cu-khien-ai-cung-muon-quay-ve_7.jpg');">
+                        <div class="photo-overlay">
+                            <h4>Chăn Trâu Đồng Cỏ</h4>
+                            <p>Hình ảnh quen thuộc của những cậu bé chăn trâu trên đồng cỏ xanh</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="photo-item" data-category="village">
+                    <div class="photo-real" style="background-image: url('https://media.doanhnghiepvn.vn/Images/Uploaded/Share/2020/04/26/Ngam-hon-que-cu-khien-ai-cung-muon-quay-ve_8.jpg');">
+                        <div class="photo-overlay">
+                            <h4>Làng Quê Yên Bình</h4>
+                            <p>Những ngôi nhà lá đơn sơ, con đường làng rợp bóng cây</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="photo-item" data-category="activities">
+                    <div class="photo-real" style="background-image: url('https://media.doanhnghiepvn.vn/Images/Uploaded/Share/2020/04/26/Ngam-hon-que-cu-khien-ai-cung-muon-quay-ve_9.jpg');">
+                        <div class="photo-overlay">
+                            <h4>Tắm Sông Quê</h4>
+                            <p>Những đứa trẻ vui đùa trong dòng nước trong xanh, tiếng cười vang vọng khắp bến sông</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="photo-item" data-category="landscape">
+                    <div class="photo-real" style="background-image: url('https://media.doanhnghiepvn.vn/Images/Uploaded/Share/2020/04/26/Ngam-hon-que-cu-khien-ai-cung-muon-quay-ve_10.jpg');">
+                        <div class="photo-overlay">
+                            <h4>Bến Sông Quê</h4>
+                            <p>Bến sông với những chiếc thuyền nan, nơi gắn liền với ký ức tuổi thơ</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="photo-item" data-category="village">
+                    <div class="photo-real" style="background-image: url('https://media.doanhnghiepvn.vn/Images/Uploaded/Share/2020/04/26/Ngam-hon-que-cu-khien-ai-cung-muon-quay-ve_11.jpg');">
+                        <div class="photo-overlay">
+                            <h4>Làng Quê Truyền Thống</h4>
+                            <p>Cây đa, bến nước, sân đình...đều là những biểu tượng sống mãi với thời gian của làng quê Việt</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="photo-item" data-category="landscape">
+                    <div class="photo-real" style="background-image: url('https://media.doanhnghiepvn.vn/Images/Uploaded/Share/2020/04/26/Ngam-hon-que-cu-khien-ai-cung-muon-quay-ve_12.jpg');">
+                        <div class="photo-overlay">
+                            <h4>Ký Ức Tuổi Thơ</h4>
+                            <p>Những hình ảnh thân thương và giàu cảm xúc với nhiều người con đất Việt</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="photo-item" data-category="activities">
+                    <div class="photo-real" style="background-image: url('https://media.doanhnghiepvn.vn/Images/Uploaded/Share/2020/04/26/Ngam-hon-que-cu-khien-ai-cung-muon-quay-ve_13.jpg');">
+                        <div class="photo-overlay">
+                            <h4>Vui Chơi Ngoài Trời</h4>
+                            <p>Trẻ em quê vui chơi với những trò đơn giản nhưng đầy niềm vui</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="photo-item" data-category="village">
+                    <div class="photo-real" style="background-image: url('https://media.doanhnghiepvn.vn/Images/Uploaded/Share/2020/04/26/Ngam-hon-que-cu-khien-ai-cung-muon-quay-ve_14.jpg');">
+                        <div class="photo-overlay">
+                            <h4>Cuộc Sống Làng Quê</h4>
+                            <p>Hình ảnh đời sống giản dị, yên bình của người dân quê</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="photo-item" data-category="landscape">
+                    <div class="photo-real" style="background-image: url('https://media.doanhnghiepvn.vn/Images/Uploaded/Share/2020/04/26/Ngam-hon-que-cu-khien-ai-cung-muon-quay-ve_15.jpg');">
+                        <div class="photo-overlay">
+                            <h4>Phong Cảnh Quê Hương</h4>
+                            <p>Vẻ đẹp bình yên của làng quê Việt Nam</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="photo-item" data-category="activities">
+                    <div class="photo-real" style="background-image: url('https://media.doanhnghiepvn.vn/Images/Uploaded/Share/2020/04/26/Ngam-hon-que-cu-khien-ai-cung-muon-quay-ve_16.jpg');">
+                        <div class="photo-overlay">
+                            <h4>Trò Chơi Tập Thể</h4>
+                            <p>Những trò chơi dân gian đòi hỏi sự đoàn kết và khéo léo</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="photo-item" data-category="village">
+                    <div class="photo-real" style="background-image: url('https://media.doanhnghiepvn.vn/Images/Uploaded/Share/2020/04/26/Ngam-hon-que-cu-khien-ai-cung-muon-quay-ve_17.jpg');">
+                        <div class="photo-overlay">
+                            <h4>Ngôi Nhà Lá</h4>
+                            <p>Những ngôi nhà đơn sơ nhưng ấm áp tình người</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="photo-item" data-category="landscape">
+                    <div class="photo-real" style="background-image: url('https://media.doanhnghiepvn.vn/Images/Uploaded/Share/2020/04/26/Ngam-hon-que-cu-khien-ai-cung-muon-quay-ve_18.jpg');">
+                        <div class="photo-overlay">
+                            <h4>Cánh Đồng Lúa</h4>
+                            <p>Cánh đồng lúa xanh mướt, biểu tượng của quê hương Việt Nam</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="photo-item" data-category="activities">
+                    <div class="photo-real" style="background-image: url('https://media.doanhnghiepvn.vn/Images/Uploaded/Share/2020/04/26/Ngam-hon-que-cu-khien-ai-cung-muon-quay-ve_19.jpg');">
+                        <div class="photo-overlay">
+                            <h4>Tuổi Thơ Hồn Nhiên</h4>
+                            <p>Những khoảnh khắc vui tươi, hồn nhiên của trẻ em làng quê</p>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz" class="quiz-section">
+        <div class="container">
+            <h2 class="section-title">Đố Vui Tuổi Thơ</h2>
+            <p class="section-subtitle">Thử thách kiến thức về những trò chơi và ký ức tuổi thơ vùng quê</p>
+            
+            <div class="quiz-container" id="quiz-container">
+                <div class="quiz-start" id="quiz-start">
+                    <div class="quiz-intro">
+                        <h3>🎯 Bạn có nhớ những gì về tuổi thơ vùng quê?</h3>
+                        <p>Tham gia trò chơi đố vui để kiểm tra kiến thức về những trò chơi dân gian và ký ức tuổi thơ!</p>
+                        <div class="quiz-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">10</span>
+                                <span class="stat-label">Câu hỏi</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">60</span>
+                                <span class="stat-label">Giây</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">100</span>
+                                <span class="stat-label">Điểm tối đa</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="start-quiz-btn" onclick="startQuiz()">Bắt Đầu Đố Vui!</button>
+                </div>
+                
+                <div class="quiz-game" id="quiz-game" style="display: none;">
+                    <div class="quiz-header">
+                        <div class="quiz-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="progress-fill"></div>
+                            </div>
+                            <span class="progress-text" id="progress-text">1/10</span>
+                        </div>
+                        <div class="quiz-timer">
+                            <span class="timer-icon">⏰</span>
+                            <span class="timer-text" id="timer-text">60</span>
+                        </div>
+                        <div class="quiz-score">
+                            <span class="score-icon">⭐</span>
+                            <span class="score-text" id="score-text">0</span>
+                        </div>
+                    </div>
+                    
+                    <div class="quiz-question" id="quiz-question">
+                        <h3 id="question-text">Câu hỏi sẽ hiện ở đây</h3>
+                        <div class="quiz-options" id="quiz-options">
+                            <!-- Options will be generated by JavaScript -->
+                        </div>
+                    </div>
+                    
+                    <div class="quiz-feedback" id="quiz-feedback" style="display: none;">
+                        <div class="feedback-content" id="feedback-content">
+                            <!-- Feedback will be shown here -->
+                        </div>
+                        <button class="next-question-btn" onclick="nextQuestion()">Câu Tiếp Theo</button>
+                    </div>
+                </div>
+                
+                <div class="quiz-result" id="quiz-result" style="display: none;">
+                    <div class="result-content">
+                        <h3 id="result-title">Kết Quả Đố Vui</h3>
+                        <div class="result-stats">
+                            <div class="result-item">
+                                <span class="result-icon">📊</span>
+                                <span class="result-label">Điểm số:</span>
+                                <span class="result-value" id="final-score">0/100</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-icon">✅</span>
+                                <span class="result-label">Câu đúng:</span>
+                                <span class="result-value" id="correct-answers">0/10</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-icon">⏱️</span>
+                                <span class="result-label">Thời gian:</span>
+                                <span class="result-value" id="time-taken">0s</span>
+                            </div>
+                        </div>
+                        <div class="result-message" id="result-message">
+                            <!-- Result message will be shown here -->
+                        </div>
+                        <div class="result-actions">
+                            <button class="restart-quiz-btn" onclick="startQuiz()">Chơi Lại</button>
+                            <button class="back-to-games-btn" onclick="showGameSelector()">Về Trò Chơi</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Game Area -->
+    <section id="interactive-section" class="interactive-section">
+        <div class="container">
+            <h2 class="section-title">Thử Nghiệm Trò Chơi</h2>
+            <div id="game-area" class="game-area">
+                <div class="game-selector">
+                    <h3>Chọn trò chơi để chơi:</h3>
+                    <div class="mini-games">
+                        <button class="mini-game-btn" onclick="startMiniGame('keo-co')">🤝 Kéo Co</button>
+                        <button class="mini-game-btn" onclick="startMiniGame('o-an-quan')">🎯 Ô Ăn Quan</button>
+                        <button class="mini-game-btn" onclick="startMiniGame('nhay-day')">🦘 Nhảy Dây</button>
+                        <button class="mini-game-btn" onclick="startMiniGame('banh-da')">⚽ Bắn Bi</button>
+                        <button class="mini-game-btn" onclick="startMiniGame('banh-dung')">🏓 Bắn Đung</button>
+                        <button class="mini-game-btn" onclick="startMiniGame('tho-chim')">🕊️ Thả Chim</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Memories Section -->
+    <section id="memories" class="memories-section">
+        <div class="container">
+            <h2 class="section-title">Ký Ức Đẹp Đẽ</h2>
+            <div class="memory-grid">
+                <div class="memory-card">
+                    <div class="memory-icon">🌅</div>
+                    <h4>Sáng Sớm</h4>
+                    <p>Những buổi sáng trong lành, chạy nhảy khắp làng</p>
+                </div>
+                <div class="memory-card">
+                    <div class="memory-icon">🌙</div>
+                    <h4>Đêm Khuya</h4>
+                    <p>Trốn tìm dưới ánh đèn dầu, tiếng cười rộn ràng</p>
+                </div>
+                <div class="memory-card">
+                    <div class="memory-icon">☔</div>
+                    <h4>Mùa Mưa</h4>
+                    <p>Chơi trong nhà, kể chuyện và đọc sách</p>
+                </div>
+                <div class="memory-card">
+                    <div class="memory-icon">🌞</div>
+                    <h4>Mùa Nắng</h4>
+                    <p>Tắm sông, chơi dưới bóng cây đa</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Tuổi Thơ Vùng Quê</h3>
+                    <p>Giữ gìn và chia sẻ những ký ức đẹp đẽ của tuổi thơ</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Liên Kết</h4>
+                    <ul>
+                        <li><a href="#home">Trang Chủ</a></li>
+                        <li><a href="#games">Trò Chơi</a></li>
+                        <li><a href="#stories">Câu Chuyện</a></li>
+                        <li><a href="#memories">Ký Ức</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Phát triển bởi <strong><a href="https://www.facebook.com/guyb022025" target="_blank" class="author-link">Bùi Văn Duyệt</a></strong> và <strong>Cursor</strong></p>
+                <p>Website được tạo ra với tình yêu dành cho những ký ức tuổi thơ vùng quê Việt Nam</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
